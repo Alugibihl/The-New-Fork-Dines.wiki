@@ -54,21 +54,47 @@
     * I can view the 30 recently posted Recipes.
       * So that I can read and interact with the recipes of my friends.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in I want to be able to view a specific Recipe its associated Comments and Likes.
+  * When I'm on the `/recipes/:id` page:
+    * I can view the content of the Recipes; as well as the associated comments and Likes.
+      * So that I can read and interact with the thoughts of my friends, and add my own thoughts in the Comments.
 
-### Updating FauxTweets
+### Updating Recipes
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my Recipes by clicking an Edit button associated with the Recipe anywhere that Recipe appears.
+  * When I'm on the `/recipes`, `/recipes/:id`, or `/users/:id/recipes` pages:
+    * I can click "Edit" to make permanent changes to recipes I have posted.
+      * So that I can fix any errors I make in my Recipes.
 
-### Deleting FauxTweets
+### Deleting Recipes
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
+* As a logged in user, I want to be able to delete my Recipes by clicking a Delete button associated with the Recipe anywhere that Recipe appears.
+  * When I'm on the `/recipes`, `/recipes/:id`, or `/users/:id/recipes` pages:
+    * I can click "Delete" to permanently delete a recipe I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
+### Viewing Ingredients
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent ingredients.
+  * When I'm on the `/ingredients` page:
+    * I can view the Ingredients.
+      * So that I can read and interact with the known Ingredients.
+
+* As a logged in I want to be able to view a specific Recipe its associated Comments and Likes.
+  * When I'm on the `/recipes/:id` page:
+    * I can view the content of the Recipes; as well as the associated comments and Likes.
+      * So that I can read and interact with the thoughts of my friends, and add my own thoughts in the Comments.
+
+### Updating Ingredients
+
+* As a logged in user, I want to be able to edit my Ingredients by clicking an Edit button associated with the Ingredient anywhere that Ingredient appears.
+  * When I'm on the `/ingredients`, `/ingredients/:id`, or `/users/:id/ingredients` pages:
+    * I can click "Edit" to make permanent changes to ingredients I have posted.
+      * So that I can fix any errors I make in my ingredients.
+
+### Deleting Ingredients
+
+* As a logged in user, I want to be able to delete my Ingredients by clicking a Delete button associated with the Ingredient anywhere that Ingredient appears.
+  * When I'm on the `/ingredients`, `/ingredients/:id`, or `/users/:id/ingredients` pages:
+    * I can click "Delete" to permanently delete a ingredient I have posted.
+      * So that when I realize I posted a wrong ingredient, I can change it
