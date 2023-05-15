@@ -1,31 +1,38 @@
 Features:
+1. New account creation, log in, log out, and guest/demo login
+    *Users can sign up, log in, and log out.
+    *Users can use a demo login to try the site.
+    *Users can't use certain features without logging in (like posting and commenting).
+    *Logged in users are directed to their home feed where posts made by other users are shown.
+    *Logged out users are directed to a modal whenever they try to click anything on the home page.
 
-1. Recipes (Full CRUD)
+2. Recipes (Full CRUD)
    * Logged in users can post Recipes.
    * Any user can view their recipes.
    * Logged in users can edit their recipes.
    * Logged in users can delete their recipes.
 
-2. Ingredients (Full CRUD)
+3. Ingredients (Full CRUD)
     * Logged in users can post Ingredients.
-    * Any user can view Ingredients.
+    * A Logged in user can view Ingredients.
     * Logged in users can edit the ingredients.
     * Logged in users can delete their ingredients.
 
-3. * Logged in users can post Comments to recipes.
-    * Any user can view Comments.
+4. Comments (Full CRUD)
+    * Logged in users can post Comments to recipes.
+    * A Logged in user can view Comments.
     * Logged in users can edit their Comments.
     * Logged in users can delete their Comments.
 
-4. Category (Partial CRUD)
+5. Category (Partial CRUD)
     * Logged in users can add to a recipe to a Category.
     * Logged in users can delete a recipe, deleting it from the category.
     * Any user can Look into the category and see the recipes in it.
 
-5. Likes (BONUS)
+6. Likes (BONUS)
     * Logged in users can Like and unlike a recipe.
     * Logged in users can dislike and undislike a recipe.
-    * Any user can Look into at the recipe and see the likes and dislikes on it.
+    * A Logged in user can Look into at the recipe and see the likes and dislikes on it.
 
-6. AWS (BONUS)
+7. AWS (BONUS)
     * Implement AWS to allow users to post images in not url format
