@@ -27,7 +27,5 @@ Features:
     * Logged in users can dislike and undislike a recipe.
     * Any user can Look into at the recipe and see the likes and dislikes on it.
 
-6. Category (BONUS)
-    * Logged in users can add to a recipe to a Category.
-    * Logged in users can delete a recipe, deleting it from the category.
-    * Any user can Look into the category and see the recipes in it.
+6. AWS (BONUS)
+    * Implement AWS to allow users to post images in not url format
