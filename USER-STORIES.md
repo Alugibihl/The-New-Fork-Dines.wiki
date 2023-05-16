@@ -72,6 +72,7 @@
   * When I'm on the `/recipes`, `/recipes/:id`, or `/users/:id/recipes` pages:
     * I can click "Delete" to permanently delete a recipe I have posted.
       * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+      * But there will be confirmation incase of an accidental click that I can back out of it.
 
 ### Viewing Ingredients
 
@@ -98,3 +99,4 @@
   * When I'm on the `/ingredients`, `/ingredients/:id`, or `/users/:id/ingredients` pages:
     * I can click "Delete" to permanently delete a ingredient I have posted.
       * So that when I realize I posted a wrong ingredient, I can change it
+      * But there will be confirmation incase of an accidental click so I can back out of it if need be.
