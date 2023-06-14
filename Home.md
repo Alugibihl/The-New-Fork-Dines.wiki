@@ -1,4 +1,4 @@
-# Welcome to The New Fork Dines wiki!
+### Welcome to The New Fork Dines wiki!
 
 [Database Schema](https://github.com/Alugibihl/The-New-Fork-Dines/wiki/DB-SCHEMA)
 
